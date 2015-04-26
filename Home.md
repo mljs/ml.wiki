@@ -7,3 +7,7 @@ Welcome to the ml wiki!
 ### Regression
 
 ### Classification
+
+## Unsupervised learning
+
+### Clustering
